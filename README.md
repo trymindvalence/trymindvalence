@@ -30,6 +30,10 @@ Mindvalence also supports Decision Briefs, mission history, follow-up questions,
 
 These capabilities are planned and are not currently available in the public beta.
 
+## Token ecosystem
+
+$MNDV is planned to launch on Ink, an Ethereum Layer 2 network. Token-based workspace payments are planned and are not yet active. Official launch information will be shared through [Mindvalence on X](https://x.com/Mindvalence) and our [documentation](https://mindvalence.com/docs#token-launch).
+
 ## Try Mindvalence
 
 Explore the workspace through the free trial at [mindvalence.com](https://mindvalence.com). Read the [official documentation](https://mindvalence.com/docs) for usage limits, product details, and ecosystem information.

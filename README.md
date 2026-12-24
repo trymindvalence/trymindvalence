@@ -1,16 +1,39 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.webp" alt="Mindvalence" width="100%">
+</p>
 
-<!--
-**trymindvalence/trymindvalence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mindvalence
 
-Here are some ideas to get you started:
+**Intelligence in Collective Motion.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mindvalence is a multi-model AI workspace designed for individual conversations, independent comparisons, and collaborative reasoning. Explore a catalog of 450+ AI models from different providers in one workspace. Model availability and selection vary by provider and beta restrictions.
+
+[Website](https://mindvalence.com) · [Documentation](https://mindvalence.com/docs) · [X](https://x.com/Mindvalence)
+
+## Available workflows
+
+| Mode | Purpose |
+| --- | --- |
+| **Focus** | Work with one AI model and continue the conversation. |
+| **Parallel** | Run up to four models on the same objective and compare perspectives. |
+| **Council** | Coordinate analysis, exploration, critique, and synthesis. |
+| **Autonomous** | Turn complex objectives into structured plans and recommendations. |
+
+Mindvalence also supports Decision Briefs, mission history, follow-up questions, model selection, and supported result exports.
+
+## What's next
+
+- Deep Research
+- Build & Review
+- Expanded Parallel Mode (6 and 8 models)
+- Token and stablecoin-based workspace access
+
+These capabilities are planned and are not currently available in the public beta.
+
+## Try Mindvalence
+
+Explore the workspace through the free trial at [mindvalence.com](https://mindvalence.com). Read the [official documentation](https://mindvalence.com/docs) for usage limits, product details, and ecosystem information.
+
+This public repository is the Mindvalence project profile. The application source code is maintained separately.
+
+Feedback is always welcome on [X](https://x.com/Mindvalence).
